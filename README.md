@@ -1,1 +1,0 @@
-# chitverification.github.io
